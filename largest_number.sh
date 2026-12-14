@@ -8,5 +8,5 @@ if [[ "$a" -eq "$b" ]];then
 elif [[ "$a" -gt "$b" ]];then
 	echo "a is greater"
 else 
-	echo "b is greater"
+	echo "b is  greater"
 fi
