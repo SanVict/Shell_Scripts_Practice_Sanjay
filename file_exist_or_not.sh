@@ -11,6 +11,6 @@ then
 		echo "File not exist in the path"
 	fi
 else
-	echo "File path not exist"
+	echo "File  path not exist"
 fi
 
